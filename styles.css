@@ -26,3 +26,26 @@ section[id]{scroll-margin-top:24px}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
+/* Readability pass: increase supporting text without changing the visual hierarchy */
+body{font-size:16px}
+.nav{font-size:13px}
+.eyebrow{font-size:11px}
+.button{font-size:13px}
+.under-link{font-size:13px}
+.proof span{font-size:11px}
+.education-note{font-size:12px;line-height:1.6}
+.note-label,.note-foot{font-size:10px}
+.tag{font-size:10px;line-height:1.5}
+.result-card p,.about-copy>p{font-size:14px;line-height:1.75}
+.fine-print{font-size:10px;line-height:1.6}
+.section-summary{font-size:13px}
+.principles>div{font-size:14px;line-height:1.65}
+.principles b{font-size:12px}
+.engagements h3{font-size:15px}
+.engagements p{font-size:13px;line-height:1.75}
+.quote span{font-size:10px}
+.footer-inner>span,.footer-inner>a:last-child,.developer-credit{font-size:10px}
+@media(max-width:430px){
+  .proof span{font-size:10px}
+  .footer-inner>span{font-size:10px}
+}
